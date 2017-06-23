@@ -76,7 +76,7 @@ The Bioengineering Department is committed to ensuring access to classes, course
 There will be a discussion board available on the Canvas site for questions about the material and additional discussion. 
 When using the discussion board, questions directly related to quiz questions will be removed. Postings on the discussion board that relate to the quiz, discuss the quiz, or post quiz questions will be considered a violation of the academic integrity policy. Individual students will be given one warning about misuse of the discussion board. After that, students will be given a zero on the quiz that they have misused the discussion board during. If a third violation occurs, students will be given a failing grade in the course.
 
-####  Evaluation and assignments:
+##  Evaluation and assignments:
 *  Reading quizzes (10%) ensure students are prepared for class and help direct the material covered in lecture and discussion. These will be at least weekly online through the course website. Quizzes may be taken multiple times (up to 5) to allow students to identify areas of the reading that they need to review. Late quizzes will not be accepted and will be scored with a zero. As we all have commitments that are sometimes more important than a quiz, the lowest quiz score will be dropped.
 
 *  In-class participation and assignments (10%) will help students integrate information and provide opportunities to gain analytical skills. These will include in class exercises (many of which will not be announced ahead of time) and assignments based on class exercises. In-class assignments will only be available to those who attend class.
