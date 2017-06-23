@@ -14,7 +14,7 @@ Section 4.5 in Deonier
 [Heather & Chain, 2016](https://doi.org/10.1016/j.ygeno.2015.11.003)  
 ## Module 3: Genome Assembly  
 ### Genome Assembly readings  
-[Compeau, Pavzner, & Tesler, 2011](https://doi:10.1038/nbt.2023)  
+[Compeau, Pevzner, & Tesler, 2011](https://doi:10.1038/nbt.2023)  
 [Nagarajan & Pop, 2013](https://doi:10.1038/nrg3367)  
 ## Module 4: Transcriptomics  
 ### Review of RNA-Seq  
