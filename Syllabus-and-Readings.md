@@ -23,7 +23,7 @@ _Computational Genome Analysis: An Introduction._,Richard C. Deonier, Michael S.
 Hard copies available at the bookstore or from Amazon.   
 Ebook available freely through the UW library system.
 
-Additional readings available online. A linked list of the readings can be found in the course schedule below.
+Additional readings available online. A linked list of the readings can be found in the Readings section below.
 
 ## Learning objectives: 
 By the end of the course, students will be able to:
@@ -128,4 +128,31 @@ Clear examples of cheating include (but are not limited to):
 *  Lying to the course staff.
 
 ## Course changes:
-The instructor reserves the right to make changes in the schedule or material at any time. These changes will be communicated to you in a timely fashion. 
+The instructor reserves the right to make changes in the schedule or material at any time. These changes will be communicated to you in a timely fashion.   
+  
+
+# Readings
+## Module 1: Introduction 
+### Introduction to genetics and genomics
+Chapter 1 in Deonier  
+### PCR readings
+[Garibyan & Avashia, 2013](https://doi.org/10.1038/jid.2013.1)  
+Chapter 6 and section 7.4 in Deonier  
+### Sequencing Libraries
+Section 4.5 in Deonier  
+[van Dijk, Jaszczyszyn, & Thermes, 2014](https://doi.org/10.1016/j.yexcr.2014.01.008)  
+[EC Seq "What is mate pair sequencing for?](https://www.ecseq.com/support/ngs/what-is-mate-pair-sequencing-useful-for)
+## Module 2: Sequencing DNA 
+### DNA sequencers
+[Heather & Chain, 2016](https://doi.org/10.1016/j.ygeno.2015.11.003)  
+## Module 3: Genome Assembly  
+### Genome Assembly readings  
+[Compeau, Pavzner, & Tesler](https://doi:10.1038/nbt.2023)  
+[Nagarajan&Pop](https://doi:10.1038/nrg3367)
+
+
+
+
+
+
+
