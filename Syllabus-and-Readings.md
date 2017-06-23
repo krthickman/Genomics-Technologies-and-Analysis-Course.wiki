@@ -100,7 +100,7 @@ Late quizzes will not be accepted and will be scored with a zero. As we all have
 
 In-class assignments will only be available to those who attend class. If you have excused absence from class, an arrangement to replace these assignments with make-up ones is at the instructor’s discretion. If an in-class assignment has a component that needs to be turned in after class, instructions will be posted on Canvas. Late submissions will not be accepted.
 
-# Late days for lab reports
+### Late days for lab reports
 For lab assignments, each student has FIVE late days to be used on any of the lab reports. It is your job to use these wisely. As it at your discretion, no extensions will be given for any of these assignments. Lab reports will be considered late at precisely the time given on the assignment, and as indicated on Canvas. One minute late is the same as 24 hours late. Each will use one of your late days. When you run out of late days, no assignment will be accepted late, and assignments turned in late without late days will be given a zero. Once you use a late day, it cannot be rescinded. You may not request a zero on a lesser-weighted assignment in an attempt to use a previously used late day on a weightier assignment. Late days may only be used on lab reports. They may not be used on final project mileposts or reports.
 
 ## Academic misconduct policies
