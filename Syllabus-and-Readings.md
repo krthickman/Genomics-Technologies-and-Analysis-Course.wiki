@@ -5,7 +5,7 @@ BIOEN 423 (Introduction to Synthetic Biology) OR BIOL 200 (Introduction to Biolo
 These courses provide a basic background in cell and molecular biology. It also provides a basic background in physics to enable students to understand the physics behind how the systems work.
 
 ### Recommended for 498:
-	BIOEN 315(Biochemical Molecular Engineering)  AND BIOEN 336 (Bioengineering Systems and Control), 
+BIOEN 315(Biochemical Molecular Engineering)  AND BIOEN 336 (Bioengineering Systems and Control), 
 	OR 
 Biochemistry (BIO 405 or BIOC 440 or B BIO 364/B CHEM 364) AND Genetics (GENOME 361 or GENOME 371)
 These courses provide some basic biochemistry and genetics to enable students to understand the biological uses for these technologies.
@@ -77,7 +77,7 @@ There will be a discussion board available on the Canvas site for questions abou
 
 When using the discussion board, questions directly related to quiz questions will be removed. Postings on the discussion board that relate to the quiz, discuss the quiz, or post quiz questions will be considered a violation of the academic integrity policy. Individual students will be given one warning about misuse of the discussion board. After that, students will be given a zero on the quiz that they have misused the discussion board during. If a third violation occurs, students will be given a failing grade in the course.
 
-Ev## aluation and assignments:
+####  Evaluation and assignments:
 •	Reading quizzes (10%) ensure students are prepared for class and help direct the material covered in lecture and discussion. These will be at least weekly online through the course website. Quizzes may be taken multiple times (up to 5) to allow students to identify areas of the reading that they need to review. Late quizzes will not be accepted and will be scored with a zero. As we all have commitments that are sometimes more important than a quiz, the lowest quiz score will be dropped.
 
 •	In-class participation and assignments (10%) will help students integrate information and provide opportunities to gain analytical skills. These will include in class exercises (many of which will not be announced ahead of time) and assignments based on class exercises. In-class assignments will only be available to those who attend class.
@@ -96,15 +96,15 @@ Ev## aluation and assignments:
 
 Notice: The University has a license agreement with VeriCite, an educational tool that helps prevent or identify plagiarism from Internet resources. Your instructor may use the service in this class by requiring that assignments are submitted electronically to be checked by VeriCite. The VeriCite Report will indicate the amount of original text in your work and whether all material that you quoted, paraphrased, summarized, or used from another source is appropriately referenced.
 
-La## te assignment policy
+## Late assignment policy
 Late quizzes will not be accepted and will be scored with a zero. As we all have commitments that are sometimes more important than a quiz, the lowest quiz score will be dropped. This means there will also be no make-up quizzes.
 
 In-class assignments will only be available to those who attend class. If you have excused absence from class, an arrangement to replace these assignments with make-up ones is at the instructor’s discretion. If an in-class assignment has a component that needs to be turned in after class, instructions will be posted on Canvas. Late submissions will not be accepted.
 
-La## te days for lab reports
+## Late days for lab reports
 For lab assignments, each student has FIVE late days to be used on any of the lab reports. It is your job to use these wisely. As it at your discretion, no extensions will be given for any of these assignments. Lab reports will be considered late at precisely the time given on the assignment, and as indicated on Canvas. One minute late is the same as 24 hours late. Each will use one of your late days. When you run out of late days, no assignment will be accepted late, and assignments turned in late without late days will be given a zero. Once you use a late day, it cannot be rescinded. You may not request a zero on a lesser-weighted assignment in an attempt to use a previously used late day on a weightier assignment. Late days may only be used on lab reports. They may not be used on final project mileposts or reports.
 
-Ac## ademic misconduct policies
+## Academic misconduct policies
 As a member of the University of Washington community, you have a responsibility to practice high standards of academic and professional honesty and integrity. This includes not engaging in academic misconduct. Academic misconduct in the College of Engineering includes:
 •	Cheating on examinations
 •	Cheating on individual projects
