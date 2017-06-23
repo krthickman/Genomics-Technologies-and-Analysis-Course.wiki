@@ -88,10 +88,10 @@ When using the discussion board, questions directly related to quiz questions wi
 *  Final Exam (25%) will asses students’ understanding of engineering and scientific principles of next-generation sequencing, and knowledge and skills of analysis in the field of DNA sequencing and genomic analysis.
 
 *  Final Project (25%) Students will work in small groups to write a report that addresses a subject in this area. There will be small assignments throughout the course to ensure students are progressing and have the tools they need to succeed. This project may take one of four forms: 
-1.	Report on engineering design of DNA technology not covered in the course.
-2.	Perform and describe an analysis of publicly available high-throughput DNA sequence data to address a biological or biomedical question.
-3.	Describe an engineering problem in the high-throughput DNA sequencing space and describe criteria and constraints of a design that would solve this problem. 
-4.	Students may propose a specific topic not mentioned above with approval by instructor. 
+1. Report on engineering design of DNA technology not covered in the course.
+2. Perform and describe an analysis of publicly available high-throughput DNA sequence data to address a biological or biomedical question.
+3. Describe an engineering problem in the high-throughput DNA sequencing space and describe criteria and constraints of a design that would solve this problem. 
+4. Students may propose a specific topic not mentioned above with approval by instructor. 
 
 Notice: The University has a license agreement with VeriCite, an educational tool that helps prevent or identify plagiarism from Internet resources. Your instructor may use the service in this class by requiring that assignments are submitted electronically to be checked by VeriCite. The VeriCite Report will indicate the amount of original text in your work and whether all material that you quoted, paraphrased, summarized, or used from another source is appropriately referenced.
 
