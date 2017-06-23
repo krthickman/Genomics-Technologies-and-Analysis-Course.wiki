@@ -24,8 +24,23 @@ Section 4.5 in Deonier
 ### Single-Cell transcriptomics  
 [Saliba, et al, 2014](https://doi.org/10.1093/nar/gku555)  
 ## Ethics Discussion  
-[Ethical Issues in Human Genetics and Genomics, Centre for Genetics Education](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjD0Ou1kNXUAhUB-2MKHdSlD9YQFggtMAA&url=http%3A%2F%2Fwww.genetics.edu.au%2Fpublications-and-resources%2Ffacts-sheets%2Ffact-sheet-19-ethical-issues-in-human-genetics-and-genomics&usg=AFQjCNHNQDsnGwc3BMvqhdtdxZNMpfwJTg)  
+[Ethical Issues in Human Genetics and Genomics, Centre for Genetics Education](http://www.genetics.edu.au/publications-and-resources/facts-sheets/fact-sheet-19-ethical-issues-in-human-genetics-and-genomics)  
 [McGuire, et al, 2013](https://doi.org/10.1126/science.1240156)  
+## Module 5: Population Genetics and Genomics and GWAS
+### Population Genetics  
+Sections 13.1-13.6 in Deonier  
+### Ancestry Analysis  
+[The 1000 Genomes Project Consortium, 2015](https://doi.org/10.1038/nature15393)  
+[Han, et al, 2017](https://doi.org/10.1038/ncomms14238)  
+### Genome Wide Association Studies  
+[Bush & Moore, 2012](https://doi.org/10.1371/journal.pcbi.1002822)  
+[Sham & Purcell, 2014](https://doi.org/10.1038/nrg3706)  
+## Module 6: Applications of Genomics
+Varies based on visiting faculty speakers  
+### Microbiomics  
+[The Human Microbiome Project Consortium, 2012](https://doi.org/10.1038/nature11234) 
 
+
+ 
 
 
