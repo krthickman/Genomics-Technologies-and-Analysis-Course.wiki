@@ -31,7 +31,7 @@ Section 4.5 in Deonier
 Sections 13.1-13.6 in Deonier  
 ### Ancestry Analysis  
 [The 1000 Genomes Project Consortium, 2015](https://doi.org/10.1038/nature15393)  
-[Han, et al, 2017](https://doi.org/10.1038/ncomms14238)  
+[Han, et al, 2017](https://www.nature.com/articles/ncomms14238?proof=true)  
 ### Genome Wide Association Studies  
 [Bush & Moore, 2012](https://doi.org/10.1371/journal.pcbi.1002822)  
 [Sham & Purcell, 2014](https://doi.org/10.1038/nrg3706)  
