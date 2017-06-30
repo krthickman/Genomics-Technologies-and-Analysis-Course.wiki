@@ -2,11 +2,11 @@ Over the past decade, development of next-generation sequencing technologies has
 
 This project provides the materials I used for the course, and may be used as a template for teaching bioengineers to enter and lead in genomic technology and analysis development. You can follow the links below to navigate to specific sections.
 
-Module 1: Introduction to Genomics
-Module 2: Sequencing Technologies
-Module 3: Genome Assembly
-Module 4: Gene Expression Analysis
-Module 5: Population Genetics and GWAS
-Module 6: Applications of Genomics
-
+Module 1: Introduction to Genomics  
+Module 2: Sequencing Technologies  
+Module 3: Genome Assembly  
+Module 4: Gene Expression Analysis  
+Module 5: Population Genetics and GWAS  
+Module 6: Applications of Genomics  
+  
 Final Project
