@@ -14,9 +14,14 @@ The first lab was a basic look at genome browsers and how to use them. This was 
 [Lab 1: Genome Browsers Assignment](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Lab%201%20Genome%20Browsers.pdf)  
 [Lab 1: Grading Rubric](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Lab%201%20Rubric.pdf)  
   
-In the third class we started looking at PCR and Sanger sequencing technologies to understand the basis of the next-generation sequencing that is coming up.  
-[Slides from Class 2](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Class%203%20-%20PCR%20and%20Sanger%20sequencing.pdf)  
+In the third class, we started looking at PCR and Sanger sequencing technologies to understand the basis of the next-generation sequencing that is coming up.  
+[Slides from Class 3](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Class%203%20-%20PCR%20and%20Sanger%20sequencing.pdf)  
+[Class 3 Exercises](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/PCR%20and%20Sequencing%20activites.pdf)  
   
+In the fourth class, we looked at libraries and how we create multiplexed libraries. 
+[Slides from Class 4](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Class%204%20-%20Libraries%20and%20Alignments.pdf)  
+[Class 4 Exercises](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Library%20Class%20Exercises.pdf)  
+
 In the second lab, I introduced the students to R and R-studio and we looked at how to align DNA sequences. 
 [Lab 2: R and Alignments](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Lab%202%20-%20R%20and%20Alignments.pdf)  
 [Lab 2: Alignment Assignment](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Lab%202%20Assignment.pdf)  
