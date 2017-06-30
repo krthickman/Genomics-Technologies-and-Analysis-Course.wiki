@@ -5,7 +5,7 @@ This project provides the materials I used for the course, and may be used as a 
 [Syllabus](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Syllabus)  
 [Readings](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Readings)  
 
-Module 1: Introduction to Genomics  
+Module 1: [Introduction to Genomics](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Introduction-to-Genomics)   
 Module 2: Sequencing Technologies  
 Module 3: Genome Assembly  
 Module 4: Gene Expression Analysis  
