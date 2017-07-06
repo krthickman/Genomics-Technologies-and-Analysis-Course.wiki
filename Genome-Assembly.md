@@ -29,6 +29,6 @@ In class after these labs we had a discussion about how to tell if a genome asse
 [Alignment Validation](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Assessment%20of%20alignments.pdf).  
   
 Suggestions for improvement of this module:  
-    1. Include more exercises where students build graphs of genomes, not just analyze them
-    2. Use server (perhaps AWS) to perform assembly and give student groups different bacterial sequences to assemble and annotate.
-    3. Have students present their bacterial assembly and annotation in place of a written report.
+>1. Include more exercises where students build graphs of genomes, not just analyze them.   
+>2. Use server (perhaps AWS) to perform assembly and give student groups different bacterial sequences to assemble and annotate.   
+> 3. Have students present their bacterial assembly and annotation in place of a written report.   
