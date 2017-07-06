@@ -1,5 +1,5 @@
 # Readings
-## Module 1: Introduction 
+## Module 1: [Introduction](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Introduction-to-Genomics) 
 ### Introduction to genetics and genomics
 Chapter 1 in Deonier  
 ### PCR readings
@@ -9,10 +9,10 @@ Chapter 6 and section 7.4 in Deonier
 Section 4.5 in Deonier  
 [van Dijk, Jaszczyszyn, & Thermes, 2014](https://doi.org/10.1016/j.yexcr.2014.01.008)  
 [EC Seq "What is mate pair sequencing for?"](https://www.ecseq.com/support/ngs/what-is-mate-pair-sequencing-useful-for)
-## Module 2: Sequencing DNA 
+## Module 2: [Sequencing DNA](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Sequencing-Technologies) 
 ### DNA sequencers
 [Heather & Chain, 2016](https://doi.org/10.1016/j.ygeno.2015.11.003)  
-## Module 3: Genome Assembly  
+## Module 3: [Genome Assembly](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Genome-Assembly)  
 ### Genome Assembly readings  
 [Compeau, Pevzner, & Tesler, 2011](https://doi.org/10.1038/nbt.2023)  
 [Nagarajan & Pop, 2013](https://doi.org/10.1038/nrg3367)  
