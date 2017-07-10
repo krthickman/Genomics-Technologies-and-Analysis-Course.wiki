@@ -8,7 +8,7 @@ This project provides the materials I used for the course, and may be used as a 
 Module 1: [Introduction to Genomics](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Introduction-to-Genomics)   
 Module 2: [Sequencing Technologies](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Sequencing-Technologies)  
 Module 3: [Genome Assembly](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Genome-Assembly)  
-Module 4: Gene Expression Analysis  
+Module 4: [Gene Expression Analysis](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Gene-Expression-Analysis)  
 Module 5: Population Genetics and GWAS  
 Module 6: Applications of Genomics  
   
