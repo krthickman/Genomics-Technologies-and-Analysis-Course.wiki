@@ -1,5 +1,5 @@
 One of the main applications of genomics is to human health. To identify which genetic changes associate with health traits, one needs to understand population genetics and build to genome-wide association studies. The first class was spent discussing some terms that are important and then discussing the basics of linkage and recombination. These were placed in the context of understanding how humans have evolved over time.  
-[Slides from class 14](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Class%2014%20-%20Pop%20Genetics.pdf)  
+[Slides from Class 14](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Class%2014%20-%20Pop%20Genetics.pdf)  
 [Exercises to introduce population genetics and linkage disequilibrium](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/population%20genetics.pdf)  
   
 In the second class in this module we started looking at the Hardy-Weinberg equilibrium and population drift. This was placed in the context of the 1000 Genome Project and some recent publications on ancestry analysis of North Americans.   
@@ -16,7 +16,12 @@ In the final class in this, we started exploring how one performs a Genome-Wide 
 >Other useful exercises I used to developed materials for this lecture include:  
 >[Stanford GWAS Course Notes](https://web.stanford.edu/class/gene210/files/writeups/2012/gwas_notes_AM.pdf) and [slides](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0ahUKEwjwg42iqYfVAhUL0mMKHTAGAWUQFggtMAE&url=https%3A%2F%2Fstanford.edu%2Fclass%2Fgene210%2Ffiles%2Flectures%2F2013%2FClass%2520GWAS.pptx&usg=AFQjCNHZRtZmwEDF1V7qFHW9S1q6kKJiUA)  
   
-  
-We performed a GWAS lab as well.
-
+In the GWAS lab we ran through the [tutorial[(http://stat-gen.org/) designed by the Foulkes Lab at Mount Holyoke College. This lab provided a real world, health application to use. It includes many data cleaning steps that allow one to explain what the possible complications of the data are. One of the visualization packages indicated in the tutorial is no longer updated (postgwas), so we used [LocusZoom](http://locuszoom.org/) to visualize the data.    
+[Lab instructions for GWAS](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Lab%205%20%E2%80%93%20GWAS.pdf)   
+[R files to run GWAS lab](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/GWAS_Rfiles.zip)   
+[Lab Report Grading Rubric](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Lab%205%20Rubric.pdf)   
+   
+Thoughts on future:
+>GWAS data isn't easy to come by, which is why I used this tutorial. It would be nice to have more data to allow students to run through on different data sets that have more interesting data.   
+>Students struggled with R a bit in this lab, which is probably good for them.
   
