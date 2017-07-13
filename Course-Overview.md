@@ -9,7 +9,7 @@ Module 1: [Introduction to Genomics](https://github.com/krthickman/Genomics-Tech
 Module 2: [Sequencing Technologies](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Sequencing-Technologies)  
 Module 3: [Genome Assembly](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Genome-Assembly)  
 Module 4: [Gene Expression Analysis](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Gene-Expression-Analysis)  
-Module 5: Population Genetics and GWAS  
+Module 5: [Population Genetics and GWAS](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Population-Genomics-and-GWAS)  
 Module 6: Applications of Genomics  
   
 Final Project
