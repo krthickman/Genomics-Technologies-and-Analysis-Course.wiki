@@ -8,8 +8,10 @@ As we moved to discussion of expression analysis, like in the Genome Assembly Mo
 [In-class exercises](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Expression%20Analysis%20Exercises.pdf) that go along with the alignment exercise and slides   
 [Slides from Class 11](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Class%2011%20-%20Expression%20Analysis.pdf)  
   
-In the final set of lectures, we discussed single-cell RNA-seq. As our understanding of the importance of heterogeneity in cell behavior has grown, so has the importance of single-cell RNA profiling. The tools that enable this were discussed.  
-[Slides from Class 12](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Class%2012%20-%20single%20cell_public.pdf)  
+In the final set of lectures, we discussed single-cell RNA-seq. As our understanding of the importance of heterogeneity in cell behavior has grown, so has the importance of single-cell RNA profiling. The tools that enable this were discussed. In small group and whole class discussions, we discussed the questions in the exercises below. At the end of lecture, we discussed genetic testing, though the information on this is found in the Applications section of the site.   
+[Slides from Class 12](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Class%2012%20-%20single%20cell_public.pdf) 
+[Exercises on Single-Cell RNA-Seq](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Single-Cell%20RNA-Seq.pdf)  
+ 
   
 In lab we performed an analysis of RNA-Seq data. We used Salmon for read mapping and Sleuth and wasabi packages in R to analyze the data. I used the [Salmon tutorial](https://combine-lab.github.io/salmon/getting_started/) as the basis for the lab for a number of reasons:
 1. The data in the tutorial have a number of different conditions that allows us to do fun things in the final analysis.  
