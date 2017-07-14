@@ -12,4 +12,4 @@ Module 4: [Gene Expression Analysis](https://github.com/krthickman/Genomics-Tech
 Module 5: [Population Genetics and GWAS](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Population-Genomics-and-GWAS)  
 Module 6: [Applications of Genomics](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Applications-of-Genomics)  
   
-Final Project
+[Final Project](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/wiki/Final-Project-Description)
