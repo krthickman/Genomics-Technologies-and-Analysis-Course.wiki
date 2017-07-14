@@ -1,1 +1,15 @@
-In the final module of the course
+This module primarily focused on Genetic testing and the benefits are perils thereof. This module included discussion of the ethical concerns of genetic testing as well as technical challenges. To frame this discussion, we started with some basic information about genetic testing.  
+[Introduction to Genetic Testing](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Genetic%20Testing%20Intro.pdf)  
+  
+During the next session, we had a discussion about the ethics of genetic testing, focusing primarily on untreatable diseases. We focused specifically on ApoE testing for Alzheimers. I started the class with a bit of a skit to get them thinking about how they would feel be given results like this. From there we had a discussion about reasons different people would make different choices about testing versus not testing. The materials from this class are below.  
+[ApoE handout](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/ApoE%20and%20Alzheimer%E2%80%99s%20Disease.pdf) given to students to help set stage for discussion of ApoE genetic testing.   
+[Script for skit](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Scenario%20Script.pdf) about receiving results of an ApoE test.   
+[Slides for Ethics and Genetic Testing Discussion](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Genetic%20Testing%20Discussion.pdf)   
+  
+This discussion went surprisingly well. Despite a relatively homogenous population in the class, we had different opinions expressed by individuals about their personal choices. These allowed us to explore the reasons different individuals might make different choices. We also identified many stakeholders involved in decisions about genetic testing. The students were very engaged and seemed to have thought more deeply about these issues than they had coming into the class.   
+   
+We had two guest speakers in this module. We had a guest from the UW medical school who helps develop and test a Breast and other cancers screen, [Research Associate Professor Thomas Walsh](http://depts.washington.edu/medgen/faculty/Tomas_Walsh.shtml). We also had [Research Assistant Professor Lea Starita](http://www.gs.washington.edu/faculty/index.htm), from UW Genome Sciences, come talk about her work characterizing the function of mutations to BRCA genes. Both of these people highlighted some of the power and challenges of genetic testing.  
+  
+Thoughts for the future  
+>This is my favorite part of the class, because we have exciting people come talk with us about new research in this area. This is the section where I learn the most.  
+>The students enjoy this section as there is little work on their part, but they get to hear about cool things.
