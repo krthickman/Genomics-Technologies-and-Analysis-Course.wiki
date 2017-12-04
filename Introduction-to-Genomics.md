@@ -25,5 +25,6 @@ In the fourth class, we looked at libraries and how we create multiplexed librar
 In the second lab, I introduced the students to R and R-studio and we looked at how to align DNA sequences.   
 [Lab 2: R and Alignments](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Lab%202%20-%20R%20and%20Alignments.pdf)  
 [Lab 2: Alignment Assignment](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Lab%202%20Assignment.pdf)  
+[Lab 2: Alignment R-files](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/tree/master/alignments_lab)
 [Lab 2: Grading Rubric](https://github.com/krthickman/Genomics-Technologies-and-Analysis-Course/blob/master/Lab%202%20rubric.pdf)  
 
